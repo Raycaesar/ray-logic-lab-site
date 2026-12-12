@@ -1,0 +1,11 @@
+---
+interface Props {
+  kind?: 'definition' | 'theorem' | 'proof' | 'example' | 'remark';
+  title: string;
+}
+const { kind = 'remark', title } = Astro.props;
+---
+<aside class="tufte-block" data-kind={kind}>
+  <strong class="tf-block-title">{title}</strong>
+  <slot />
+</aside>

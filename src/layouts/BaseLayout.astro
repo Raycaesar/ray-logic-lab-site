@@ -32,7 +32,7 @@ const alternateURL = Astro.site
 ---
 
 <!doctype html>
-<html lang={isZh ? 'zh-CN' : 'en'}>
+<html data-tufte-blog="" lang={isZh ? 'zh-CN' : 'en'}>
   <head>
     <meta charset="UTF-8" />
     <meta
@@ -65,10 +65,10 @@ const alternateURL = Astro.site
       title="Ray Logic Lab RSS"
       href="/rss.xml"
     />
-    <!-- ray-editorial-theme:v1 -->
-  <script is:inline src="/ray-theme/editorial.js"></script>
-  <link rel="stylesheet" href="/ray-theme/editorial.css" />
-</head>
+  <!-- ray-tufte-blog-v1 -->
+    <script is:inline src="/ray-theme/tufte.js"></script>
+    <link rel="stylesheet" href="/ray-theme/tufte.css" />
+  </head>
 
   <body>
     <header class="site-header">
@@ -76,10 +76,10 @@ const alternateURL = Astro.site
         class="site-nav"
         aria-label={isZh ? '主导航' : 'Main navigation'}
       >
-        <a class="site-name" href="/">Rui Zhu / 祝瑞</a>
+        <a class="site-name" href="https://ray-logic-lab.pages.dev/">Rui Zhu / 祝瑞</a>
 
         <div class="nav-links">
-          <a href="/">{isZh ? '主页' : 'Home'}</a>
+          <a href="https://ray-logic-lab.pages.dev/">{isZh ? '主页' : 'Home'}</a>
 
           <a href={`/${lang}/blog/`}>
             {isZh ? '博客' : 'Blog'}
