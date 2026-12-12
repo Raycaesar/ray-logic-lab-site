@@ -1,0 +1,6 @@
+---
+interface Props { id: string; label?: string; }
+const { id, label = '⊕' } = Astro.props;
+const noteId = `tufte-note-${id}`;
+---
+<label for={noteId} class="margin-toggle" title="Margin note">{label}</label><input type="checkbox" id={noteId} class="margin-toggle" aria-label="Toggle margin note" /><span class="marginnote"><slot /></span>

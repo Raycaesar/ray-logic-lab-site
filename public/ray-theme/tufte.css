@@ -1,0 +1,140 @@
+/* Ray Logic Lab / Tufte Academic. Standard CSS, also valid SCSS.
+   The original MIT-licensed Tufte rules are scoped in tufte-base.css. */
+@import url('./tufte-base.css');
+html[data-tufte-blog] {
+  color-scheme:light;
+  --paper:#faf7ee; --background:#faf7ee; --background-soft:#f1ecdf;
+  --panel:#fffcf4; --panel-solid:#fffcf4; --panel-soft:#efe9dc;
+  --ink:#292720; --text:#292720; --muted:#625c51; --line:#c7bda9;
+  --accent:#805b2c; --accent-strong:#66461f; --accent-soft:#eee4d1;
+  --link:#315e50; --blue:#315e50; --gold:#805b2c; --green:#315e50;
+  --rose:#8a4942; --violet:#68536e; --radius:4px;
+  --book-serif:et-book, 'Palatino Linotype', Palatino, 'Noto Serif SC', 'Songti SC', 'STSong', SimSun, Georgia, serif;
+  --book-sans:system-ui,'Noto Sans SC','Microsoft YaHei',sans-serif;
+  --book-width:1320px; --book-rule:#b9a27a; --book-shadow:0 12px 30px #49330f0b;
+}
+html[data-tufte-blog][data-tufte-theme='dark'] {
+  color-scheme:dark;
+  --paper:#201e1b; --background:#201e1b; --background-soft:#292620;
+  --panel:#2a2722; --panel-solid:#2a2722; --panel-soft:#342f27;
+  --ink:#efe7d7; --text:#efe7d7; --muted:#c2b6a1; --line:#564d3f;
+  --accent:#d9b77f; --accent-strong:#e5c99d; --accent-soft:#403627;
+  --link:#a8c7ad; --blue:#a8c7ad; --gold:#d9b77f; --green:#a8c7ad;
+  --rose:#e0a79b; --violet:#c7b0d2; --book-rule:#8d7656; --book-shadow:none;
+}
+html[data-tufte-blog] { scroll-behavior:smooth; scroll-padding-top:6rem; }
+html[data-tufte-blog] body {
+  width:100%; max-width:none; margin:0; padding:0; background:var(--paper); color:var(--ink);
+  font-family:var(--book-serif); line-height:1.65; min-height:100vh;
+}
+html[data-tufte-blog] a { color:var(--link); text-underline-offset:.19em; }
+html[data-tufte-blog] a:hover { color:var(--accent); }
+html[data-tufte-blog] :is(a,button,input,select,summary):focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+html[data-tufte-blog] .site-header { background:var(--paper); border-top:3px solid var(--accent); border-bottom:3px double var(--book-rule); backdrop-filter:none; }
+html[data-tufte-blog] .site-nav { max-width:var(--book-width); gap:1rem; padding:.85rem clamp(1rem,4vw,3rem); }
+html[data-tufte-blog] .site-name { font:600 1.2rem/1.2 var(--book-serif); letter-spacing:.025em; color:var(--ink); }
+html[data-tufte-blog] .nav-links { gap:.8rem 1.15rem; font:500 .82rem/1.4 var(--book-sans); }
+html[data-tufte-blog] .nav-links a { color:var(--muted); }
+html[data-tufte-blog] .nav-links a:hover { color:var(--accent); }
+html[data-tufte-blog] .language-link { border-radius:2px; border-color:var(--line); }
+html[data-tufte-blog] .page-container { max-width:var(--book-width); width:100%; padding:clamp(2rem,5vw,4.5rem) clamp(1rem,4vw,3rem) 5rem; }
+html[data-tufte-blog] .site-footer { max-width:var(--book-width); border-top:3px double var(--book-rule); font: .84rem/1.7 var(--book-serif); }
+html[data-tufte-blog] .blog-index { max-width:1000px; margin:0 auto; }
+html[data-tufte-blog] .blog-intro { position:relative; background:transparent; text-align:center; padding:clamp(1.4rem,4vw,3rem) 1.2rem 2rem; border:1px solid var(--book-rule); border-top:4px double var(--book-rule); border-bottom:4px double var(--book-rule); border-radius:0; box-shadow:none; margin-bottom:2rem; }
+html[data-tufte-blog] .blog-intro::before { content:'❦'; display:block; font-size:1.65rem; line-height:1; color:var(--accent); margin:0 auto 1rem; }
+html[data-tufte-blog] .blog-intro h1 { font:400 clamp(2.6rem,6vw,4.5rem)/1.18 var(--book-serif); letter-spacing:.01em; margin:.6rem 0 .8rem; }
+html[data-tufte-blog] .blog-kicker, html[data-tufte-blog] .article-kicker { color:var(--accent); font:600 .82rem/1.5 var(--book-serif); letter-spacing:.16em; font-variant:small-caps; }
+html[data-tufte-blog] .blog-intro > p:not(.blog-kicker) { max-width:46rem; margin:.65rem auto; color:var(--muted); }
+html[data-tufte-blog] .blog-actions { justify-content:center; margin:1rem auto; font:500 .86rem/1.5 var(--book-sans); }
+html[data-tufte-blog] .text-button { font-weight:500; }
+html[data-tufte-blog] .post-count { font:400 .82rem/1.5 var(--book-sans); }
+html[data-tufte-blog] .tf-index-tools { display:flex; gap:.7rem; flex-wrap:wrap; align-items:center; padding:1rem; margin:0 0 1rem; border:1px solid var(--line); background:var(--panel); border-radius:3px; }
+html[data-tufte-blog] .tf-index-tools input, html[data-tufte-blog] .tf-index-tools select { color:var(--ink); background:var(--paper); border:1px solid var(--line); padding:.65rem .7rem; border-radius:2px; font: .88rem/1.4 var(--book-sans); min-width:0; }
+html[data-tufte-blog] .tf-index-tools input { flex:1 1 230px; }
+html[data-tufte-blog] .tf-index-tools select { flex:0 1 auto; max-width:100%; }
+html[data-tufte-blog] .tf-index-tools output { flex:1 0 100%; color:var(--muted); font: .8rem/1.4 var(--book-sans); }
+html[data-tufte-blog] .post-list { counter-reset:tfentry; display:block; margin:0; padding:0; }
+html[data-tufte-blog] .post-list > li:not([hidden]) { counter-increment:tfentry; }
+html[data-tufte-blog] .post-list > li[hidden] { display:none !important; }
+html[data-tufte-blog] .post-card { position:relative; padding:1.7rem 1rem 1.7rem 4rem; border:0; border-bottom:1px solid var(--line); background:transparent; border-radius:0; box-shadow:none; transition:background-color .25s ease; }
+html[data-tufte-blog] .post-card::before { content:counter(tfentry,decimal-leading-zero); position:absolute; top:1.9rem; left:1rem; font:400 1.2rem/1 var(--book-serif); color:var(--accent); font-variant-numeric:tabular-nums; }
+html[data-tufte-blog] .post-card::after { content:''; position:absolute; top:1.7rem; bottom:1.7rem; left:3rem; width:1px; background:var(--line); }
+html[data-tufte-blog] .post-card:hover { background:var(--panel); transform:none; border-color:var(--line); }
+html[data-tufte-blog] .post-card h2 { font:400 clamp(1.45rem,3vw,2.05rem)/1.35 var(--book-serif); margin:0; }
+html[data-tufte-blog] .post-card h2 a { color:var(--ink); }
+html[data-tufte-blog] .post-card h2 a:hover { color:var(--link); text-decoration:underline; }
+html[data-tufte-blog] .post-description { margin:.65rem 0; color:var(--muted); font-size:1.05rem; }
+html[data-tufte-blog] .post-details,html[data-tufte-blog] .article-meta { font:400 .82rem/1.6 var(--book-sans); color:var(--muted); }
+html[data-tufte-blog] .tag,html[data-tufte-blog] .status-badge { border-radius:2px; font:500 .73rem/1.4 var(--book-sans); }
+html[data-tufte-blog] .tag { color:var(--link); border:1px solid var(--line); background:transparent; }
+html[data-tufte-blog] .status-badge { color:var(--accent-strong); background:var(--accent-soft); border:1px solid var(--line); }
+html[data-tufte-blog] .blog-post { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,740px) minmax(0,1fr); column-gap:clamp(1rem,2vw,2rem); max-width:none; align-items:start; margin:0; }
+html[data-tufte-blog] .blog-post > * { grid-column:2; min-width:0; }
+html[data-tufte-blog] .blog-post > .back-link { justify-self:start; font:500 .83rem/1.5 var(--book-sans); }
+html[data-tufte-blog] .article-header { background:transparent; border:0; border-bottom:3px double var(--book-rule); padding:1.2rem 0 1.75rem; border-radius:0; box-shadow:none; }
+html[data-tufte-blog] .article-header h1 { color:var(--ink); font:400 clamp(2.1rem,4.2vw,3.5rem)/1.23 var(--book-serif); letter-spacing:-.025em; overflow-wrap:anywhere; }
+html[data-tufte-blog] .article-description { font:400 1.15rem/1.65 var(--book-serif); color:var(--muted); }
+html[data-tufte-blog] .translation-panel { padding:.8rem 1rem; margin:0 0 1.6rem; border:1px solid var(--line); border-left:3px solid var(--link); border-radius:0; background:var(--panel); font:.9rem/1.5 var(--book-sans); }
+html[data-tufte-blog] .tf-toc { grid-column:1; grid-row:4; position:sticky; top:5.8rem; width:100%; min-width:0; max-height:calc(100vh - 7rem); overflow:auto; padding:.8rem .75rem; border-top:3px double var(--book-rule); border-bottom:1px solid var(--line); background:var(--paper); font:.83rem/1.5 var(--book-sans); }
+html[data-tufte-blog] .tf-toc summary { cursor:pointer; color:var(--accent); font-weight:650; }
+html[data-tufte-blog] .tf-toc ol { list-style:none; padding:0; margin:.7rem 0 0; }
+html[data-tufte-blog] .tf-toc li { margin:.35rem 0; padding-inline-start:.45rem; border-inline-start:1px solid var(--line); }
+html[data-tufte-blog] .tf-toc li[data-level='3'] { margin-inline-start:.7rem; }
+html[data-tufte-blog] .tf-toc li[data-level='4'] { margin-inline-start:1.25rem; }
+html[data-tufte-blog] .tf-toc a { display:block; color:var(--muted); text-decoration:none; overflow-wrap:anywhere; }
+html[data-tufte-blog] .tf-toc a[aria-current='location'] { color:var(--link); font-weight:650; }
+html[data-tufte-blog] .blog-post:has(.tf-toc) > .article-content { grid-row:4; }
+html[data-tufte-blog] .article-content { font:400 clamp(1.12rem,1.6vw,1.28rem)/1.83 var(--book-serif); min-width:0; overflow-wrap:break-word; }
+html[data-tufte-blog]:lang(zh) .article-content { font-size:clamp(1.06rem,1.45vw,1.17rem); line-height:1.95; }
+html[data-tufte-blog] .article-content > p, html[data-tufte-blog] .article-content > :is(ul,ol,dl) { margin:1.1em 0; line-height:inherit; }
+html[data-tufte-blog] .article-content > :is(h2,h3,h4) { scroll-margin-top:1rem; font-family:var(--book-serif); color:var(--ink); line-height:1.35; font-weight:400; margin:2.2em 0 .65em; }
+html[data-tufte-blog] .article-content > h2 { font-size:1.75em; border:0; border-top:1px solid var(--line); padding-top:.7em; }
+html[data-tufte-blog] .article-content > h3 { font-size:1.35em; }
+html[data-tufte-blog]:lang(zh) .article-content > :is(h2,h3) { font-style:normal; font-weight:600; }
+html[data-tufte-blog] .article-content > blockquote { background:transparent; border-left:2px solid var(--book-rule); color:var(--muted); padding:.25rem 0 .25rem 1.2rem; margin:1.6em 0; }
+html[data-tufte-blog] .article-content > figure { max-width:100%; margin:1.8em 0; }
+html[data-tufte-blog] .article-content > figure > img { border:1px solid var(--line); padding:.25rem; border-radius:0; max-width:100%; height:auto; }
+html[data-tufte-blog] .article-content > figure > figcaption { font: .83em/1.5 var(--book-serif); color:var(--muted); padding:.55rem 0; }
+html[data-tufte-blog] .article-content > pre { background:var(--panel); border:1px solid var(--line); border-radius:2px; color:var(--ink); padding:1rem; max-width:100%; overflow:auto; }
+html[data-tufte-blog] .article-content > pre > code { white-space:pre; }
+html[data-tufte-blog] .article-content .katex-display { max-width:100%; overflow-x:auto; overflow-y:hidden; padding:.45rem 0; }
+html[data-tufte-blog] .article-content > table { display:block; max-width:100%; overflow-x:auto; border-collapse:collapse; font-size:.86em; margin:1.5em 0; }
+html[data-tufte-blog] .article-content > table :is(th,td) { text-align:left; padding:.5rem .7rem; border-bottom:1px solid var(--line); }
+html[data-tufte-blog] .article-content > table th { border-top:2px solid var(--book-rule); border-bottom:1px solid var(--book-rule); }
+html[data-tufte-blog] .article-content :is(.sidenote,.marginnote) { float:right; clear:right; width:clamp(6rem,12vw,11rem); margin-right:calc(-1 * (clamp(6rem,12vw,11rem) + clamp(1rem,2vw,2rem))); font: .8rem/1.55 var(--book-serif); color:var(--muted); padding:.3rem 0 .3rem .65rem; border-left:1px solid var(--book-rule); }
+html[data-tufte-blog] .article-content input.margin-toggle { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
+html[data-tufte-blog] .article-content label.margin-toggle { cursor:pointer; color:var(--accent); }
+html[data-tufte-blog] .article-content input.margin-toggle:focus-visible + :is(.sidenote,.marginnote) { outline:1px dotted var(--accent); }
+html[data-tufte-blog] .tufte-block { display:block; border:1px solid var(--line); border-left:3px solid var(--accent); background:var(--panel); padding:1rem 1.2rem; margin:1.6em 0; border-radius:0; }
+html[data-tufte-blog] .tufte-block[data-kind='theorem'] { border-left-color:var(--green); }
+html[data-tufte-blog] .tufte-block[data-kind='remark'],html[data-tufte-blog] .tufte-block[data-kind='example'] { border-left-color:var(--rose); }
+html[data-tufte-blog] .tufte-block[data-kind='proof'] { border-left-color:var(--muted); background:transparent; }
+html[data-tufte-blog] .tufte-block > .tf-block-title { display:block; font:600 .85rem/1.4 var(--book-sans); color:var(--accent); letter-spacing:.04em; margin-bottom:.5rem; }
+html[data-tufte-blog] .tufte-block[data-kind='theorem'] > .tf-block-title { color:var(--green); }
+html[data-tufte-blog] .tufte-block[data-kind='example'] > .tf-block-title,html[data-tufte-blog] .tufte-block[data-kind='remark'] > .tf-block-title { color:var(--rose); }
+html[data-tufte-blog] .tufte-block > :last-child { margin-bottom:0; }
+html[data-tufte-blog] .revision-note,html[data-tufte-blog] .support-card,html[data-tufte-blog] .empty-state { background:var(--panel); border:1px solid var(--line); border-top:3px double var(--book-rule); border-radius:0; box-shadow:none; }
+html[data-tufte-blog] .support-dialog { background:var(--panel); color:var(--ink); border-color:var(--line); border-radius:4px; }
+html[data-tufte-blog] .support-dialog .support-qr-grid figure { background:var(--panel-soft); }
+html[data-tufte-blog] .article-footer-nav { font:.88rem/1.5 var(--book-sans); border-top:3px double var(--book-rule); }
+html[data-tufte-blog] .tf-toggle,html[data-tufte-blog] .tf-backtop { cursor:pointer; color:var(--accent); border:1px solid var(--line); background:var(--panel); border-radius:3px; font:1.15rem/1 var(--book-serif); padding:.6rem .75rem; }
+html[data-tufte-blog] .tf-backtop { position:fixed; bottom:1.5rem; right:1.5rem; z-index:15; box-shadow:var(--book-shadow); }
+html[data-tufte-blog] .tf-backtop[hidden] { display:none; }
+html[data-tufte-blog] .tf-progress { height:3px; background:var(--accent); position:fixed; top:0; left:0; z-index:100; width:100%; transform:scaleX(0); transform-origin:left center; pointer-events:none; }
+html[data-tufte-blog] .tf-reading-meta { color:var(--muted); font: .8rem/1.5 var(--book-sans); margin:.8rem 0 0; }
+@media(max-width:1120px) {
+  html[data-tufte-blog] .blog-post { display:block; max-width:760px; margin:auto; }
+  html[data-tufte-blog] .tf-toc { position:static; max-height:none; margin:1rem 0 1.6rem; }
+  html[data-tufte-blog] .article-content :is(.sidenote,.marginnote) { float:none; display:block; clear:both; width:auto; margin:.65em 0; padding:.45rem .7rem; background:var(--panel-soft); }
+  html[data-tufte-blog] .article-content input.margin-toggle:not(:checked) + :is(.sidenote,.marginnote) { display:none; }
+}
+@media(max-width:600px) {
+  html[data-tufte-blog] .site-nav { gap:.5rem; }
+  html[data-tufte-blog] .post-card { padding-inline:2.5rem .25rem; }
+  html[data-tufte-blog] .post-card::before { left:.1rem; font-size:1rem; }
+  html[data-tufte-blog] .post-card::after { left:1.8rem; }
+  html[data-tufte-blog] .post-card-heading { flex-wrap:wrap; gap:.5rem; }
+  html[data-tufte-blog] .tf-backtop { bottom:.75rem; right:.75rem; }
+}
+@media(prefers-reduced-motion:reduce) { html[data-tufte-blog] { scroll-behavior:auto; } html[data-tufte-blog] .post-card { transition:none; } }
+@media print { html[data-tufte-blog],html[data-tufte-blog][data-tufte-theme='dark'] { color-scheme:light; --paper:#fff; --ink:#111; --text:#111; --muted:#444; --line:#bbb; --accent:#333; --accent-strong:#333; --link:#111; --panel:#fff; --panel-soft:#eee; --book-rule:#aaa; } html[data-tufte-blog] :is(.site-header,.tf-toc,.tf-backtop,.tf-progress,.tf-index-tools,.article-footer-nav) { display:none; } html[data-tufte-blog] .blog-post { display:block; } html[data-tufte-blog] .article-content :is(.sidenote,.marginnote) { display:block !important; float:none; width:auto; margin:1em 0; } }

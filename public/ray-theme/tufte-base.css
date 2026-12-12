@@ -1,0 +1,49 @@
+/* Tufte CSS — scoped selection of upstream rules (MIT).
+   Source: https://github.com/edwardtufte/tufte-css/blob/b5d7b7bbe5ce9c4c50fcfad4f19ee3646cfd7ae1/tufte.css
+   Adaptation: scope to article prose; global page geometry is supplied by Ray's theme.
+   Copyright (c) 2014 Dave Liepmann
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE. */
+@layer ray-tufte-upstream {
+  .article-content { font-family: et-book, Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif; counter-reset: sidenote-counter; }
+  .article-content h1 { font-weight: 400; margin-top: 4rem; margin-bottom: 1.5rem; font-size: 3.2rem; line-height: 1; }
+  .article-content h2 { font-style: italic; font-weight: 400; margin-top: 2.1rem; margin-bottom: 1.4rem; font-size: 2.2rem; line-height: 1; }
+  .article-content h3 { font-style: italic; font-weight: 400; font-size: 1.7rem; margin-top: 2rem; margin-bottom: 1.4rem; line-height: 1; }
+  .article-content hr { display:block; height:1px; border:0; border-top:1px solid #ccc; margin:1em 0; padding:0; }
+  .article-content p.subtitle { font-style:italic; margin-top:1rem; margin-bottom:1rem; font-size:1.8rem; display:block; line-height:1; }
+  .article-content p { margin-top:1.4rem; margin-bottom:1.4rem; padding-right:0; vertical-align:baseline; }
+  .article-content div.epigraph { margin:5em 0; }
+  .article-content div.epigraph > blockquote { margin-top:3em; margin-bottom:3em; }
+  .article-content div.epigraph > blockquote, .article-content div.epigraph > blockquote > p { font-style:italic; }
+  .article-content div.epigraph > blockquote > footer { font-style:normal; }
+  .article-content div.epigraph > blockquote > footer > cite { font-style:italic; }
+  .article-content figure { padding:0; border:0; font-size:100%; font:inherit; vertical-align:baseline; margin:0 0 3em 0; }
+  .article-content img { max-width:100%; height:auto; }
+  .article-content figure.fullwidth img { width:100%; }
+  .article-content .sidenote, .article-content .marginnote { float:right; clear:right; margin-top:.3rem; margin-bottom:0; font-size:1.1rem; line-height:1.3; vertical-align:baseline; position:relative; }
+  .article-content .sidenote-number { counter-increment:sidenote-counter; }
+  .article-content .sidenote-number:after, .article-content .sidenote:before { font-family:et-book-roman-old-style, Georgia, serif; position:relative; vertical-align:baseline; }
+  .article-content .sidenote-number:after { content:counter(sidenote-counter); font-size:1rem; top:-.5rem; left:.1rem; }
+  .article-content .sidenote:before { content:counter(sidenote-counter) " "; font-size:1rem; top:-.5rem; }
+  .article-content div.fullwidth, .article-content table.fullwidth { width:100%; }
+  .article-content div.table-wrapper { overflow-x:auto; font-family:"Trebuchet MS", "Gill Sans", "Gill Sans MT", sans-serif; }
+  .article-content .sans { font-family:"Gill Sans", "Gill Sans MT", Calibri, sans-serif; letter-spacing:.03em; }
+  .article-content span.newthought { font-variant:small-caps; font-size:1.2em; }
+  .article-content .fullwidth { clear:both; }
+  .article-content label.sidenote-number { display:inline-block; max-height:2rem; }
+  .article-content .iframe-wrapper { position:relative; padding-bottom:56.25%; padding-top:25px; height:0; }
+  .article-content .iframe-wrapper iframe { position:absolute; top:0; left:0; width:100%; height:100%; }
+}
